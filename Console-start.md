@@ -1,0 +1,2 @@
+# Console
+Console is a powerful tool for testing and debugging. You can easily add a premade one from the prefabs folder or making your own. For that you need the GameConsoleInterface script. You can easily toggle the console with back quote, use up and down arrows to loop through previous commands and insert text in the input field.
