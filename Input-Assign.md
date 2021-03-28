@@ -3,7 +3,7 @@ Input Assign is a class for rebinding keys in the settings menu of your game. Yo
 ### Parameters:
 * KeyName - name of the key.
 * keyText - optional TMPro Text that will display the specified key.
-* Listiner - InputListiner that will listen for key input. You can just add it onto the same Gameobject as the InputAssign.
+* Listener - InputListener that will listen for key input. You can just add it onto the same GameObject as the InputAssign.
 * OnStartListening - UnityEvent that is triggered, when the listener will start listening for the key.
 * OnAssign - UnityEvent that is triggered, when the key is assigned.
 
