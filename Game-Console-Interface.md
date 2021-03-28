@@ -1,4 +1,6 @@
 The console interface is your way of using the qASIC Console. It displays logs and can send commands. It doesn't process commands or logs, it just displays information and communicates with the controller.
+
+# Parameters:
 * LogLimit - limit of how much logs will be displayed in the interface. By default it's set to 64
 * ConsoleConfig - the config file of your console, that will be updated in the controller.
 * SelectOnOpen - toggles if the input field should be enabled by default
