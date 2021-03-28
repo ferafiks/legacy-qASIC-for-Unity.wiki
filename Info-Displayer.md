@@ -2,9 +2,9 @@ Info Displayer is an object that displays basic information about the game (fe. 
 
 ### Parameters:
 * DisplayerName - name of the displayer. You can have multiple displayers in the scene fe. for left side and right side, that can have heir own names.
-* Seperator - text seperating line arguments and its value. By default it is set to ": ".
+* Seperator - text separating line arguments and its value. By default it is set to ": ".
 * ExceptUnknown - decides if a line should be displayed if it isn't defined by default in the defaultLines.
-* defaultLines - default line names that will be displayed on start
+* DefaultLines - default line names that will be displayed on start
 * StartText - text that is added before displayed information. This can be used for text tags.
 * EndText - text that is added after displayed information.
 * Text - text to display information.
