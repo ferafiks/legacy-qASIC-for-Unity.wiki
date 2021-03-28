@@ -12,7 +12,7 @@
 * Input Management
   * [Input Manager](https://github.com/DockFrankenstein/qASIC/wiki/Input-Manager)
   * [Input Assign](https://github.com/DockFrankenstein/qASIC/wiki/Input-Assign)
-  * [Input Listiner](https://github.com/DockFrankenstein/qASIC/wiki/Input-Listiner)
+  * [Input Listener](https://github.com/DockFrankenstein/qASIC/wiki/Input-Listener)
   * [Set Global Input Keys](https://github.com/DockFrankenstein/qASIC/wiki/Set-Global-Input-Keys)
 * File Management
   * [File Manager](https://github.com/DockFrankenstein/qASIC/wiki/File-Manager)
