@@ -1,4 +1,3 @@
-# Console
 Console controller is the main brain of the qASIC console. It processes logs and commands. Commands use a very advanced split system, that allows you to write long messages as one argument.
 
 ### Functions:
