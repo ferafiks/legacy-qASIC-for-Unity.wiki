@@ -4,7 +4,16 @@
   * [Game Console Controller](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Controller)
   * [Game Console Command](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Command)
 * Options
-  * TODO
+  * [Basic Options](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Options)
+  * [Menu Option](https://github.com/DockFrankenstein/qASIC/wiki/Menu-Option)
+  * [Creating your own setting](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-setting)
+  * [Options Controller](https://github.com/DockFrankenstein/qASIC/wiki/Options-Controller)
+  * [Options Dropdown](https://github.com/DockFrankenstein/qASIC/wiki/Options-Dropdown)
+  * [Options Framelimit Dropdown](https://github.com/DockFrankenstein/qASIC/wiki/Options-Framelimit-Dropdown)
+  * [Options Load](https://github.com/DockFrankenstein/qASIC/wiki/Options-Load)
+  * [Options Resolution Dropdown](https://github.com/DockFrankenstein/qASIC/wiki/Options-Resolution-Dropdown)
+  * [Options Slider](https://github.com/DockFrankenstein/qASIC/wiki/Options-Slider)
+  * [Options Toggle](https://github.com/DockFrankenstein/qASIC/wiki/Options-Toggle)
 * Audio Management
   * [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
   * [Audio Data](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Data)
