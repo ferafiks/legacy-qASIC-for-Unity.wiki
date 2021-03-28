@@ -1,0 +1,1 @@
+Simple StateMaschineBehabiour that loads specified scene OnStateExit. You need to transition out of the animation for it to work.
