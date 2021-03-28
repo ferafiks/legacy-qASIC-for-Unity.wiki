@@ -10,7 +10,10 @@
   * [Audio Data](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Data)
   * [Audio Menu Setting](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Menu-Setting)
 * Input Management
-  * TODO
+  * [Input Manager](https://github.com/DockFrankenstein/qASIC/wiki/Input-Manager)
+  * [Input Assign](https://github.com/DockFrankenstein/qASIC/wiki/Input-Assign)
+  * [Input Listiner](https://github.com/DockFrankenstein/qASIC/wiki/Input-Listiner)
+  * [Set Global Input Keys](https://github.com/DockFrankenstein/qASIC/wiki/Set-Global-Input-Keys)
 * File Management
   * [File Manager](https://github.com/DockFrankenstein/qASIC/wiki/File-Manager)
   * [Config Controller](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller)
