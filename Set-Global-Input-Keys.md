@@ -1,0 +1,1 @@
+Assigns Input Preset to the Input Manager. Save path and key presets can be configured in the Input Preset.
