@@ -15,7 +15,10 @@
   * [File Manager](https://github.com/DockFrankenstein/qASIC/wiki/File-Manager)
   * [Config Controller](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller)
 * Info Displayer
-  * [Info Displayer](https://github.com/DockFrankenstein/qASIC/wiki/)
+  * [Info Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Info-Displayer)
+  * [Displayer Line Settings](https://github.com/DockFrankenstein/qASIC/wiki/Displayer-Line-Settings)
+  * [Basic Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Displayer)
+  * [Version Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Version-Displayer)
 * Others
   * [Info](https://github.com/DockFrankenstein/qASIC/wiki/Info)
   * [qDebug](https://github.com/DockFrankenstein/qASIC/wiki/qDebug)
