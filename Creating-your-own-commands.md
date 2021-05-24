@@ -14,7 +14,7 @@ public override void Run(List<string> args)
 {
     //Example command
     if(!CheckForArgumentCount(args, 0)) return;
-    Log("Hello world;", "default");
+    Log("Hello world!", "default");
 }
 ```
 
@@ -33,7 +33,7 @@ public override void Run(List<string> args)
     switch(result)
     {
         case 0:
-            Log("Hello world", "default");
+            Log("Hello world!", "default");
             break;
         case 1:
             LogError("This is an error message");
