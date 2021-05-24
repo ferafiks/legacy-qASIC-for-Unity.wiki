@@ -8,7 +8,7 @@ To create the console go to _GameObject/qASIC/Game console_. By default, the con
 To log a message you can simply use `qASIC.qDebug.Log` or `qASIC.qDebug.LogError` to log an error message. You can also use `qASIC.Console.GameConsoleController.Log` for more advanced options. Logs can use a color, or a color tag. Tags can be assigned in the GameConsoleTheme object. By default, there are three tags: default, error and qasic.
 
 ### Creating custom commands
-To create a command go to _Create/qASIC/Console Command_. In there you can change the name of the command, description, detailed description (Help), aliases and logic. In the Run method, you have access to the arguments. You can check if they are in a certain Range by `CheckForArgumentCount` and `CheckForArgumentCountMin`. You can log messages with Log and LogError. After finishing the command, you can execute it by running: <command name> <arg0> <args1> ...
+To create a command go to _Create/qASIC/Console Command_. In there you can change the name of the command, description, detailed description (Help), aliases and logic. In the Run method, you have access to the arguments. You can check if they are in a certain Range by `CheckForArgumentCount` and `CheckForArgumentCountMin`. You can log messages with Log and LogError. After finishing the command, you can execute it by running: `<command name> <arg0> <args1> ...`
 
 ### Customizing
 You can assign your own GameConsoleConfig in the GameConsoleInterface. In there you can change if exceptions should get logged, how the Help command works, colors and more. You can find a more detailed description here. You can also replace GameConsoleTheme for your own.
