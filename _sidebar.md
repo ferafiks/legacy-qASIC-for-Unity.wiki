@@ -27,7 +27,7 @@
 * Input Management
   * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Input-Manager)
   * [Input Manager](https://github.com/DockFrankenstein/qASIC/wiki/Input-Manager)
-  * [Input Manager Preset]
+  * [Input Manager Preset](https://github.com/DockFrankenstein/qASIC/wiki/Input-Manager-Preset)
   * [Input Assign](https://github.com/DockFrankenstein/qASIC/wiki/Input-Assign)
   * [Input Listener](https://github.com/DockFrankenstein/qASIC/wiki/Input-Listener)
   * [Set Global Input Keys](https://github.com/DockFrankenstein/qASIC/wiki/Set-Global-Input-Keys)
