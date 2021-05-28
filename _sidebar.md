@@ -1,12 +1,4 @@
-* Getting started
-  * [Home](https://github.com/DockFrankenstein/qASIC/wiki/Home)
-  * [Console](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-basics)
-  * [Audio Management](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager-basics)
-  * [Input Management](https://github.com/DockFrankenstein/qASIC/wiki/Input-Manager-basics)
-  * [File Management](https://github.com/DockFrankenstein/qASIC/wiki/File-Managment-basics)
-  * [Info Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Info-Displayer-basics)
-  * [Toggler](https://github.com/DockFrankenstein/qASIC/wiki/Toggler-basics)
-  * [Others](https://github.com/DockFrankenstein/qASIC/wiki/Others-basics)
+* [Home](https://github.com/DockFrankenstein/qASIC/wiki/Home)
 * Console
   * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Game-Console)
   * [Built in commands](https://github.com/DockFrankenstein/qASIC/wiki/Built-in-commands)
