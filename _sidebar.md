@@ -10,6 +10,7 @@
   * [Game Console Theme](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Theme)
   * [Game Console Log](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Log)
 * Options
+  * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Options)
   * [Basic Options](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Options)
   * [Options Load](https://github.com/DockFrankenstein/qASIC/wiki/Options-Load)
   * [Options Slider](https://github.com/DockFrankenstein/qASIC/wiki/Options-Slider)
@@ -35,6 +36,7 @@
   * [File Manager](https://github.com/DockFrankenstein/qASIC/wiki/File-Manager)
   * [Config Controller](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller)
 * Info Displayer
+  * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Info-Displayer)
   * [Info Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Info-Displayer)
   * [Basic Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Displayer)
   * [Version Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Version-Displayer)
