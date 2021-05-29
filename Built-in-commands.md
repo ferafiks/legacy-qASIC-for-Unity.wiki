@@ -1,4 +1,7 @@
-This is the list of built in commands to qASIC Game Console:
+# Introduction
+In qASIC there are already plenty of simple built in commands. They can be as simple as `clear`, or as complicated as `changeoption`.
+
+# List of all commands
 * clear - clears console. Aliases: clr, cls.
 * echo - logs message to console. Aliases: print.
 * exit - closes the game. Aliases: quit.
