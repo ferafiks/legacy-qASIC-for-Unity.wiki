@@ -1,13 +1,13 @@
-### Introduction
+# Introduction
 In qASIC Game Console you can write your own commands, handle arguments and speed up the development process. It can be used simple as: changing a variable, to a complete restart of the game.
 
-### Creating a new command
+# Creating a new command
 To create a command go to: _Create/qASIC/Console Command_. It will be automatically added to the command list.
 
-### Changing information
+# Changing information
 Modify `CommandName` to change your commands name. You also need to change the description, which is a message that will show up in the help list by running command `help`. You can also change `Help`, which is a detailed message which will show up after running (if it is enabled in the configuration file) `help <command>`
 
-### Writing your own commands
+# Writing your own commands
 When the command is executed, it will invoke the Run method. At first you need to check for argument count. This will insure that the user has entered enough information for the command. This can be achieved with the `CheckForArgumentCount` or `CheckForArgumentCountMin` method. This method will return false if there is too many or not enough arguments. It will also automatically log an error message to the console.
 ```cs
 public override void Run(List<string> args)
