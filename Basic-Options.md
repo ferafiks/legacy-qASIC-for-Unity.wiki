@@ -1,7 +1,8 @@
-Built in basic options. They can be used for controlling resolution, framerate resolution, fullscreen etc. You can see an example, or copy from the Options Example scene.
+# Introduction
+There are already some very basic built in options to qASIC. They can be used for controlling resolution, framerate resolution, fullscreen etc. You can see an example of them in the Options Example scene.
 
-### Options:
+# Options:
 * resolution
-* fullscreen (fullscreen and fullscreen mode)
+* fullscreen
 * framelimit
 * vsync
