@@ -1,10 +1,11 @@
-Script that loads user preferences and reduces lag. You can specify the path, the editor path and template of the settings file.
+# Introduction
+This is the script that is used for loading user preferences and reducing lag. Currently options save all user settings with the [ConfigController](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller), but there are plans for the future to add support for [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs).
 
-### How does it reduce lag?
-qASIC's Options Controller uses reflections to get every single OptionsSetting attribute in the entire solution. This takes a very long time when the game is running, so by loading it on awake, the lag is unnoticeable. You can also select to load once, so the lag will be even smaller.
+# How does it reduce lag?
+Getting all options and their tags takes a long time. While your game is running such a simple thing as toggling fullscreen will freeze your game for even a couple of seconds. To prevent that OptionsLoad loads them on awake.
 
-### Parameters:
-* LoadOnce - if it should only load once, or on every awake
-* UserSavePath - save path of the settings file in the persistent data path
-* EditorUserSavePath - save path of the settings file in the persistent data path that is only used in the editor
-* SaveFilePreset - template of the setting file. If you want to use it, create a text asset and edit it to your liking
+# Properties:
+* LoadOnce - decides if it should only load once, or on every awake (fe. when the scene reloads)
+* UserSavePath - save path of user preferences in the persistent data folder
+* EditorUserSavePath - save path of user preferences in the persistent data folder that is only used in the editor
+* SaveFilePreset - template of the setting file for [ConfigController](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller)
