@@ -14,7 +14,6 @@
   * [Basic Options](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Options)
   * [Options Load](https://github.com/DockFrankenstein/qASIC/wiki/Options-Load)
   * [Menu Option](https://github.com/DockFrankenstein/qASIC/wiki/Menu-Option)
-  * [Built in Menu Options](https://github.com/DockFrankenstein/qASIC/wiki/Built-in-Menu-Options)
   * [Options Advanced Dropdown](https://github.com/DockFrankenstein/qASIC/wiki/Advanced-Options-Dropdown)
   * [Options Controller](https://github.com/DockFrankenstein/qASIC/wiki/Options-Controller)
   * [Creating your own setting](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-setting)
