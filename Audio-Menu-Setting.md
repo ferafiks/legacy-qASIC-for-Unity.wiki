@@ -1,9 +1,13 @@
-Script responsible for changing mixers parameter with a slider. It requires component 'Slider'. You need to attach this to a Gameobject with the slider, add PreviewValue(float value) to the OnValueChanged UnityEvent and add SetValue() to the PointerUp Event in the Event Trigger.
+# Introduction
+Audio Menu Setting is used for changing mixer parameters in game.
 
-### Parameters:
-* ParameterName - name of the parameter.
+# Setup
+Attach component to a slider and add an [Event Trigger](https://docs.unity3d.com/2018.3/Documentation/ScriptReference/EventSystems.EventTrigger). In the slider add `PreviewValue` to `OnValueChanged` event. Then in the Event Trigger add `SetValue` to `PointerUp` event. You cannot add `SetValue` to `OnValueChanged`, because then the game will keep saving and logging every frame the slider is changed.
 
-### Functions:
-* PreviewValue(float value) - previews value in the audio manager.
-* SetValue() - changes parameter in the audio manager from the slider.
-* Initialize() - initializes Audio Menu Setting. This function is called on start.
+# Properties:
+* ParameterName - name of the parameter
+
+# Methods:
+* PreviewValue - previews value in the [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
+* SetValue - changes value in the [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
+* Initialize - initializes Audio Menu Setting. This function is called on start
