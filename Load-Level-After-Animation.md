@@ -1,1 +1,8 @@
-Simple StateMaschineBehabiour that loads specified scene OnStateExit. You need to transition out of the animation for it to work.
+# Introduction
+Simple script that loads specified scene OnStateExit in the animator.
+
+# Usage
+Attach the component to the animation, remember to transition out of it for the script to work.
+
+# Properties
+* SceneName - name of the scene
