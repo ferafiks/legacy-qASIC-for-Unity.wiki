@@ -1,4 +1,5 @@
+# Introduction
 Special class containing qASIC information.
 
-### Variables:
+# Properties:
 * Version - current qASIC version
