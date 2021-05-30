@@ -1,17 +1,18 @@
-Audio Manager can be used for playing music or sound effects in fe. 2d game. It works tag based, where you can only play one sound with the same tag.
+# Introduction
+Audio Manager lets you play audio clips globally. It can be used for playing music, or sound effects. It uses channels, to keep track of audio sources.
 
-### Parameters:
-* Mixer - the audio mixer that will be used for changing parameters and loading them
-* RoundValue - if set to true, the manager will only saved rounded values.
-* SaveFilePreset - preset for the audio save file (read more on config controller)
-* UserSavePath - path in the persistent data path, where users settings will be saved to
-* EditorUserSavePath - user save path that will be used in the editor.
+# Properties:
+* Mixer - the audio mixer that will be used for changing parameters and loading preferences
+* RoundValue - if set to true, the manager will only save rounded values.
+* SaveFilePreset - preset for the preferences file
+* UserSavePath - path in the persistent data folder, where user preferences will be saved
+* EditorUserSavePath - path in the persistent data folder, where user preferences will be saved for the editor
 
-### Static functions
-* LoadSettings() - loads user settings. This function will be called at start
-* GetParameterFloat(string name, out float value) - gets a parameter out of the mixer.
-* ChangeParameterFloat(string name, float value, bool preview) - changes mixers parameter. If preview is set to true, the result will be saved and logged to console. This can be used in the settings to preview sliders
-* Play(string channelName, AudioData data) - plays sound in the specified channel
-* Stop(string channelName) - stops clip playback in the specified channel
-* Pause(string channelName) - pauses clip in the specified channel
-* UnPause(string channelName) - resumes clip playback in the specified channel
+# Methods
+* LoadSettings - loads user settings
+* GetParameterFloat - returns float parameter value from the mixer
+* ChangeParameterFloat - changes a specified float parameter in the mixer. If preview is set to true, changes won't be saved nor logged to console
+* Play - plays audio clip in the specified channel
+* Stop - stops audio clip in the specified channel
+* Pause - pauses audio clip in the specified channel
+* UnPause - resumes audio clip in the specified channel
