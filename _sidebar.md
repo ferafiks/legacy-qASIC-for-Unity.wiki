@@ -61,5 +61,5 @@
 * [Info](https://github.com/DockFrankenstein/qASIC/wiki/Info)
 * [qDebug](https://github.com/DockFrankenstein/qASIC/wiki/qDebug)
 * [Load Level After Animation](https://github.com/DockFrankenstein/qASIC/wiki/Load-Level-After-Animation)
-* [Unity Events Ext](https://github.com/DockFrankenstein/qASIC/wiki/Unity-Events)
+* [Unity Events](https://github.com/DockFrankenstein/qASIC/wiki/Unity-Events)
 * [Vector String Conversion](https://github.com/DockFrankenstein/qASIC/wiki/Vector-String-Conversion)
