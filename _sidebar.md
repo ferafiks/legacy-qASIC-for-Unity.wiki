@@ -10,6 +10,7 @@
 * [Game Console Command](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Command)
 * [Game Console Config](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Config)
 * [Game Console Theme](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Theme)
+* [Customizing your Game Console](https://github.com/DockFrankenstein/qASIC/wiki/Customizing-your-Game-Console)
 * [Game Console Log](https://github.com/DockFrankenstein/qASIC/wiki/Game-Console-Log)
 
 # Options
