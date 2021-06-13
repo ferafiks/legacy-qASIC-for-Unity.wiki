@@ -23,9 +23,10 @@
 * [Creating your own setting](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-setting)
 
 # Audio Management
- * [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
- * [Audio Data](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Data)
- * [Audio Menu Setting](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Menu-Setting)
+* [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
+* [Audio Source Controller](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Source-Controller)
+* [Audio Data](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Data)
+* [Audio Menu Setting](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Menu-Setting)
 
 # Input Management
 * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Input-Manager)
