@@ -4,7 +4,7 @@
 
 
 # Introduction
-qASIC is a simple set of tools that help you make games quicker. It's a great tool for prototyping or just game development. With such features as the console you can easily fix errors at runtime or debug faster.
+qASIC is a simple collection of tools for quickly creating games in Unity. It comes with a lot of basic features that can make your game more accessible to others and help you debug faster and easier.
 
 # qASIC features:
 * [Console](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Game-Console)
@@ -17,7 +17,7 @@ qASIC is a simple set of tools that help you make games quicker. It's a great to
 * [Toggler](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Toggler)
 
 # [Console](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Game-Console)
-The qASIC Game Console has been one of the first features ever created in qASIC. It is a powerful tool for ensuring your game runs properly and to debug, or fix certain issues on the spot. Everything is handled in the GameConsoleController, but to be able to visualize the results, you need to use GameConsoleInterface. You can write your own commands or use one of the built in ones.
+The qASIC Game Console has been one of the first features ever created in qASIC. It is a powerful tool for ensuring your game runs properly and to debug, or fix certain issues on the spot. Everything is handled in the GameConsoleController, but to be able to visualize the results, you need to use the GameConsoleInterface. You can write your own commands or use one of the built in ones.
 
 # [Options](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Options)
 Settings menus in unity are one of the most messy parts of every game. A giant list of random functions isn't the cleanest solution. In qASIC you can use the Options System for simple and quick settings in your game. Instead of the aforementioned giant list, qASIC uses a reflection based tag system. You can easily add a component to a toggle and assign a setting. There are some built in options like fullscreen, or resolution. You can add your own settings, or your own Menu scripts depending on your game. Even without a menu, you can use `changeoption` in the console.
