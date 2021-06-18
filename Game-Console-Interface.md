@@ -16,4 +16,4 @@ The interface component requires a Toggler. You can make your own or use on of t
 * DiscardPreviousCommand - resets command index
 * RefreshLogs - resets logs
 * RunCommand - runs the command specified in the input field
-* ResetScroll() - resets scroll position
+* ResetScroll - resets scroll position
