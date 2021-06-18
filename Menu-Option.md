@@ -8,7 +8,7 @@ Menu Option is an abstract class that is used for assigning values from the in g
 * Save - if the value should be saved
 
 # Methods:
-* LoadOption() - called on start. This is where the value of the object should be assigned (fe. this is where you should set the value of the slider). Example: 
+* LoadOption - called on start. This is where the value of the object should be assigned (fe. this is where you should set the value of the slider). Example: 
 ```cs
 public override void LoadOption()
 {
@@ -17,5 +17,5 @@ public override void LoadOption()
     _toggle.SetIsOnWithoutNotify(value);
 }
 ```
-* GetPropertyName(object property) - returns the name of the object. Override this, if you would like to change the naming
-* SetValue(object value, bool log) - Sets value of the specified setting if it is active
+* SetValue - changes value of the specified setting
+* GetLabel - returns string to use as the label
