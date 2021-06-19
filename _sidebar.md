@@ -46,7 +46,7 @@
 * [Basic Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Displayer)
 * [Version Displayer](https://github.com/DockFrankenstein/qASIC/wiki/Version-Displayer)
 * [Creating your own displayers](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-displayer)
-* [Displayer Value Assigner](https://github.com/DockFrankenstein/qASIC/wiki/Displayer-Line-Settings)
+* [Displayer Value Assigner](https://github.com/DockFrankenstein/qASIC/wiki/Displayer-Value-Assigner)
 * [Displayer Line](https://github.com/DockFrankenstein/qASIC/wiki/Displayer-Value-Assigner)
 
 # Toggler
