@@ -1,6 +1,7 @@
-Built in script, that displays project, unity and qASIC versions to the specified displayer.
+# Introduction
+The Version Displayer can display version of unity, or your project.
 
-### Line settings:
-* Project - displays version of the game specified in the build settings.
-* Unity - displays version of the used Unity game engine.
-* qASIC - displays version of qASIC.
+# Value Assigners:
+* Project - version of the game specified in the build settings
+* Unity - version of Unity
+* qASIC - version of qASIC
