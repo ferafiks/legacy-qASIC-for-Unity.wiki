@@ -3,4 +3,4 @@ To create a setting you need to add the OptionsSetting Attribute to your method 
 
 # Properties
 * name - name of the setting
-* type - methods arguments type
+* type - method's arguments type
