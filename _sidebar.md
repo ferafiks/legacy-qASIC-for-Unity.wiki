@@ -17,10 +17,10 @@
 * [Getting started](https://github.com/DockFrankenstein/qASIC/wiki/Getting-started-with-Options)
 * [Basic Options](https://github.com/DockFrankenstein/qASIC/wiki/Basic-Options)
 * [Options Load](https://github.com/DockFrankenstein/qASIC/wiki/Options-Load)
+* [Creating your own setting](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-setting)
+* [Options Controller](https://github.com/DockFrankenstein/qASIC/wiki/Options-Controller)
 * [Menu Option](https://github.com/DockFrankenstein/qASIC/wiki/Menu-Option)
 * [Options Advanced Dropdown](https://github.com/DockFrankenstein/qASIC/wiki/Advanced-Options-Dropdown)
-* [Options Controller](https://github.com/DockFrankenstein/qASIC/wiki/Options-Controller)
-* [Creating your own setting](https://github.com/DockFrankenstein/qASIC/wiki/Creating-your-own-setting)
 
 # Audio Management
 * [Audio Manager](https://github.com/DockFrankenstein/qASIC/wiki/Audio-Manager)
