@@ -5,7 +5,7 @@ This is the script that is used for loading user preferences and reducing lag. C
 Getting all options and their tags takes a long time. While your game is running such a simple thing as toggling fullscreen will freeze your game for even a couple of seconds. To prevent that OptionsLoad loads them on awake.
 
 # Properties:
-* LoadOnce - decides if it should only load once, or on every awake (fe. when the scene reloads)
+* LoadOnce - decides if it should only load once, or on every awake (when the scene reloads)
 * UserSavePath - save path of user preferences in the persistent data folder
 * EditorUserSavePath - save path of user preferences in the persistent data folder that is only used in the editor
 * SaveFilePreset - template of the setting file for [ConfigController](https://github.com/DockFrankenstein/qASIC/wiki/Config-Controller)
